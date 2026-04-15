@@ -1,2 +1,5 @@
 # R-M_vip_project
-Test project
+
+mise use tuist@4.0.0 (to get needed tuis version)
+
+tuist generate (to create project files)
